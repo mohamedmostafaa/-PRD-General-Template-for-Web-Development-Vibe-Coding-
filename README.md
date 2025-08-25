@@ -1,0 +1,1 @@
+# -PRD-General-Template-for-Web-Development-Vibe-Coding-
